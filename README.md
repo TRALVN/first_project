@@ -1,1 +1,69 @@
-my first test Git repo
+## About the Project
+
+my first test Git repo  
+
+### Built With
+
+Whose woods these are I think I know.
+
+## Getting Started
+
+* His house is in the village though;
+* He will not see me stopping here;
+* To watch his woods fill up with snow.
+
+### Prerequisited
+
+- My little horse must think it queer
+- To stop without a farmhouse near
+- Between the woods and frozen lake
+- The darkest evening of the year.
+
+### Installation
+
+He gives his harness bells a shake
+To ask if there is some mistake.
+The only other sound’s the sweep
+Of easy wind and downy flake.
+
+## Usage
+
+The woods are lovely, dark and deep,
+But I have promises to keep,
+And miles to go before I sleep,
+And miles to go before I sleep.
+
+## Roadmap
+
+Two roads diverged in a yellow wood,
+And sorry I could not travel both
+And be one traveler, long I stood
+And looked down one as far as I could
+To where it bent in the undergrowth.
+
+## Contributing
+
+1. Then took the other, as just as fair,
+2. And having perhaps the better claim,
+3. Because it was grassy and wanted wear;
+4. Though as for that the passing there
+5. Had worn them really about the same.
+
+## License
+
+And both that morning equally lay
+In leaves no step had trodden black.
+Oh, I kept the first for another day!
+
+## Contract
+
+Yet knowing how way leads on to way,
+I doubted if I should ever come back.
+
+## Acknowledgments
+
+I shall be telling this with a sigh
+Somewhere ages and ages hence:
+Two roads diverged in a wood, and I—
+I took the one less traveled by,
+And that has made all the difference.
