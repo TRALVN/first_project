@@ -2,19 +2,25 @@
 
 my first test Git repo  
 
+***
+
 ### Built With
 
 Whose woods these are I think I know.
 
+---
+
 ## Getting Started
 
-* His house is in the village though;
-* He will not see me stopping here;
-* To watch his woods fill up with snow.
+* His house is in *the village though*;
+* He will not see **me stopping here**;
+* To watch his woods ***fill up with snow***.
+
+___
 
 ### Prerequisited
 
-- My little horse must think it queer
+- My little horse ('must think it queer')
 - To stop without a farmhouse near
 - Between the woods and frozen lake
 - The darkest evening of the year.
@@ -51,9 +57,9 @@ To where it bent in the undergrowth.
 
 ## License
 
-And both that morning equally lay
-In leaves no step had trodden black.
-Oh, I kept the first for another day!
+* _And both that morning equally lay_
+* __In leaves no step had trodden black.__
+* ___Oh, I kept the first for another day!___
 
 ## Contract
 
