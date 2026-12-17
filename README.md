@@ -36,7 +36,7 @@ my first test Git repo
 
 |Name|URL|Logo|
 |----|---|----|
-|React|||
+|React|https://ru.react.js.org/|<img src="https://ru.react.js.org//logo-og.png" width=50 />|
 |Vue.js|||
 |Angular|||
 |Svelte|||
