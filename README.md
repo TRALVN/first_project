@@ -41,8 +41,8 @@ Whose woods these are I think I know.
 * His house is in *the village though*;
 * He will not see **me stopping here**;
 * To watch his woods ***fill up with snow***.
-  
-<a href="#readme-top">back to top</a>
+
+<p align="right"><a href="#readme-top">back to top</a></p>
 ___
 
 ### Prerequisited
@@ -66,7 +66,7 @@ But I have promises to keep,
 And miles to go before I sleep,
 And miles to go before I sleep.
 
-<a href="#readme-top">back to top</a>
+<p align="right"><a href="#readme-top">back to top</a></p>
 
 ## Roadmap
 
@@ -84,7 +84,7 @@ To where it bent in the undergrowth.
 4. Though as for that the passing there
 5. Had worn them really about the same.
    
-<a href="#readme-top">back to top</a>
+<p align="right"><a href="#readme-top">back to top</a></p>
 
 ## License
 
@@ -97,7 +97,7 @@ To where it bent in the undergrowth.
 Yet knowing how way leads on to way,
 I doubted if I should ever come back.
 
-<a href="#readme-top">back to top</a>
+<p align="right"><a href="#readme-top">back to top</a></p>
 
 ## Acknowledgments
 
