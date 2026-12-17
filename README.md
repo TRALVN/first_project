@@ -72,9 +72,11 @@ And miles to go before I sleep.
 
 ## Roadmap
 
-- [x] some text
-- [x] some text
-- [x] some text
+- [x] Add Changelog
+- [x] Add back to top links
+- [] Add Additional Templates
+- [] Add "components" document to easily copy & paste sections of the readme
+- [] Add Additional Templates
       
 Two roads diverged in a yellow wood,
 And sorry I could not travel both
