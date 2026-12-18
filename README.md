@@ -32,6 +32,8 @@ my first test Git repo
 
 ***
 
+<!-- Markdown — это облегчённый язык разметки текста. -->
+
 ### Built With
 
 |Name|URL|Logo|
