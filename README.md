@@ -99,7 +99,7 @@ And miles to go before I sleep.
 Two roads diverged in a yellow wood,
 And sorry I could not travel both
 And be one traveler, long I stood
-And looked down one as far as I could:shipit:
+And looked down one as far as I could 🎽
 To where it bent in the undergrowth.
 
 <!-- Contributing -->
@@ -108,7 +108,7 @@ To where it bent in the undergrowth.
 1. Then took the other, as just as fair,
 2. And having perhaps the better claim,
 3. Because it was grassy and wanted wear;
-4. Though as for that the passing there
+4. Though as for that the passing there:
 5. Had worn them really about the same.
    
 <p align="right"><a href="#readme-top">back to top</a></p>
