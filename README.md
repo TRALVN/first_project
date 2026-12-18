@@ -65,7 +65,7 @@ ___
 ### Prerequisited
 
 - My little horse ('must think it queer')
-- To stop without a farmhouse near
+- To stop without a farmhouse near🥹
 - Between the woods and frozen lake
 - The darkest evening of the year.🥲
 
@@ -99,7 +99,7 @@ And miles to go before I sleep.
 Two roads diverged in a yellow wood,
 And sorry I could not travel both
 And be one traveler, long I stood
-And looked down one as far as I could
+And looked down one as far as I could:shipit:
 To where it bent in the undergrowth.
 
 <!-- Contributing -->
