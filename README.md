@@ -67,7 +67,7 @@ ___
 - My little horse ('must think it queer')
 - To stop without a farmhouse near
 - Between the woods and frozen lake
-- The darkest evening of the year.
+- The darkest evening of the year.🥲
 
 <!-- Installation -->
 ### Installation
@@ -75,7 +75,7 @@ ___
 He gives his harness bells a shake
 To ask if there is some mistake.
 The only other sound’s the sweep
-Of easy wind and downy flake.
+Of easy wind and downy flake.⚔️
 
 <!-- Usage -->
 ## Usage
