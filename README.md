@@ -29,12 +29,13 @@
 ## About the Project
 
 my first test Git repo  
-
+ 
 ***
 
 <!-- Markdown — это облегчённый язык разметки текста. -->
 
 [comment]: # (Суть: Markdown позволяет быстро писать читаемый текст, который легко преобразуется в HTML или другие форматы.)
+[//]: # (Markdown в GitHub — это облегчённый язык разметки, используемый для форматирования текста в README, Issues, Pull Requests, Discussions и Wiki.) 
 
 ### Built With
 
