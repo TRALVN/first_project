@@ -35,7 +35,7 @@ my first test Git repo
 ### Built With
 
 |Name|URL|Logo|
-|----|---|----|
+|:---|:-:|---:|
 |React|https://ru.react.js.org/|<img src="https://ru.react.js.org//logo-og.png" width=50 />|
 |Vue.js|https://vuejs.org/|<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN820nG9FCi-AYdk6V19nGi7CfP7nQNrTNIyktxCkBNg&s" width=50 />|
 |Angular|https://angular.dev/|<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv8Q9Y17iP9yV07pJQIuBtfKqoy5nKcP_GiIamFG9udg&s=10" width=50 />|
