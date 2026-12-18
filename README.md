@@ -37,6 +37,7 @@ my first test Git repo
 [comment]: # (Суть: Markdown позволяет быстро писать читаемый текст, который легко преобразуется в HTML или другие форматы.)
 [//]: # (Markdown в GitHub — это облегчённый язык разметки, используемый для форматирования текста в README, Issues, Pull Requests, Discussions и Wiki.) 
 
+<!-- Built With -->
 ### Built With
 
 |Name|URL|Logo|
@@ -50,6 +51,7 @@ Whose woods these are I think I know.
 
 ---
 
+<!-- Getting Started -->
 ## Getting Started
 
 * His house is in *the village though*;
@@ -59,6 +61,7 @@ Whose woods these are I think I know.
 <p align="right"><a href="#readme-top">back to top</a></p>
 ___
 
+<!-- Prerequisited -->
 ### Prerequisited
 
 - My little horse ('must think it queer')
@@ -66,6 +69,7 @@ ___
 - Between the woods and frozen lake
 - The darkest evening of the year.
 
+<!-- Installation -->
 ### Installation
 
 He gives his harness bells a shake
@@ -73,6 +77,7 @@ To ask if there is some mistake.
 The only other sound’s the sweep
 Of easy wind and downy flake.
 
+<!-- Usage -->
 ## Usage
 
 The woods are lovely, dark and deep,
@@ -82,6 +87,7 @@ And miles to go before I sleep.
 
 <p align="right"><a href="#readme-top">back to top</a></p>
 
+<!-- Roadmap -->
 ## Roadmap
 
 - [x] Add Changelog
@@ -96,6 +102,7 @@ And be one traveler, long I stood
 And looked down one as far as I could
 To where it bent in the undergrowth.
 
+<!-- Contributing -->
 ## Contributing
 
 1. Then took the other, as just as fair,
@@ -106,16 +113,19 @@ To where it bent in the undergrowth.
    
 <p align="right"><a href="#readme-top">back to top</a></p>
 
+<!-- Top Contributors: -->
 ### Top Contributors:
 
 [![Top contributors image](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqtffrIeYOMEcswrNv_pjxwc8ucxGcC9rAXeadyoFz2IIoSNovmyzWe2jH&s=10)](test)
 
+<!-- License -->
 ## License
 
 * _And both that morning equally lay_
 * __In leaves no step had trodden black.__
 * ___Oh, I kept the first for another day!___
 
+<!-- Contract -->
 ## Contract
 
 Yet knowing how way leads on to way,
@@ -123,6 +133,7 @@ I doubted if I should ever come back.
 
 <p align="right"><a href="#readme-top">back to top</a></p>
 
+<!-- Acknowledgments -->
 ## Acknowledgments
 
 I shall be telling this with a sigh
